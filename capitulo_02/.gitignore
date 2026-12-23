@@ -1,8 +1,14 @@
 __pycache__/
 .ipynb_checkpoints/
 .venv/
-dados/
+dados/*
+!dados/california.png
+!dados/housing.tgz
+!dados/housing.csv
 artefatos/
-originais/images/
-originais/datasets/
+originais/images/**
+!originais/images/end_to_end_project/
+!originais/images/end_to_end_project/california.png
+originais/datasets/*
+!originais/datasets/housing.tgz
 originais/*.pkl

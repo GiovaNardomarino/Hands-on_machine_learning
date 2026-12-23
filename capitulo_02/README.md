@@ -12,7 +12,9 @@ python -m pip install -r requirements.txt
 python -m jupyterlab
 ```
 
-A primeira execução baixa [os dados](https://github.com/ageron/data/blob/main/housing.tgz) e [o mapa](https://github.com/ageron/handson-ml3/blob/main/images/end_to_end_project/california.png) usados por Aurélien Géron. Os arquivos ficam em `dados/`. A validação usa três dobras e quatro processos no máximo. A grade testa quatro combinações e a busca aleatória, oito.
+O repositório inclui [os dados](dados/housing.tgz) e [o mapa](dados/california.png) dos repositórios de Aurélien Géron ([fonte dos dados](https://github.com/ageron/data/blob/main/housing.tgz) e [fonte do mapa](https://github.com/ageron/handson-ml3/blob/main/images/end_to_end_project/california.png)). Para consultar os 20.640 distritos, abra o [CSV extraído](dados/housing.csv). Os dois notebooks leem o arquivo compactado e a imagem localmente quando executados em suas respectivas pastas.
+
+A validação usa três dobras e quatro processos no máximo. A grade testa quatro combinações e a busca aleatória, oito.
 
 ## Prever sem treinar de novo
 
@@ -31,4 +33,4 @@ distrito = pd.DataFrame([{
 print(f"US$ {modelo.predict(distrito)[0]:.2f}")
 ```
 
-Os dados baixados e o modelo treinado ficam fora do Git. O notebook mantém os gráficos e resultados para leitura.
+O modelo treinado fica fora do Git. O notebook mantém os gráficos e resultados para leitura.
